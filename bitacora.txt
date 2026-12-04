@@ -6,6 +6,13 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+05      commit -m "Paso 05"
+06      checkout master
+07      branch Herramientas
+07      checkout Herramientas
+08      add herramientas.txt
+08      add bitacora.txt
+09      commit -m "Paso 09"
 11     stash
 11     checkout master
 12     push origin DatosPersonales
@@ -17,3 +24,8 @@
                                     es el mismo en el que esta el HEAD en master.
 14     add bitacora.txt
 14     commit -m "Paso 14"
+15      checkout Herramientas
+16      stash pop
+16      add herramientas.txt
+16      add bitacora.txt
+16      commit -m "Paso 16"
