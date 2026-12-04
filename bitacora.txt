@@ -6,3 +6,14 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+11     stash
+11     checkout master
+12     push origin DatosPersonales
+13                                  Las fusiones serian por fast forward,
+                                    ya que en master no se han generado
+                                    ni localmente ni de forma remota
+                                    nuevos commits ni cambios, por lo que
+                                    el commit de origen de ambas ramas
+                                    es el mismo en el que esta el HEAD en master.
+14     add bitacora.txt
+14     commit -m "Paso 14"
