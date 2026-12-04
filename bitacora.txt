@@ -17,19 +17,30 @@
 08      add herramientas.txt
 08      add bitacora.txt
 09      commit -m "Paso 09"
-11     stash
-11     checkout master
-12     push origin DatosPersonales
+11      stash
+11      checkout master
+12      push origin DatosPersonales
 13                                  Las fusiones serian por fast forward,
                                     ya que en master no se han generado
                                     ni localmente ni de forma remota
                                     nuevos commits ni cambios, por lo que
                                     el commit de origen de ambas ramas
                                     es el mismo en el que esta el HEAD en master.
-14     add bitacora.txt
-14     commit -m "Paso 14"
+14      add bitacora.txt
+14      commit -m "Paso 14"
 15      checkout Herramientas
 16      stash pop
 16      add herramientas.txt
 16      add bitacora.txt
 16      commit -m "Paso 16"
+17      checkout master
+18      merge Herramientas          Surgen conflictos que resuelvo mediante
+                                    visual studio code y su resolutor de conflictos
+                                    con el archivo bitacora, fusión recursiva
+                                    al estar la rama master en un commit diferente
+                                    al que se creo la rama Herramientas
+19      merge DatosPersonales       Surgen conflictos, resueltos igual que en la anterior
+                                    fusión con el archivo bitacora, genera una fusión
+                                    recursiva por el mismo motivo que la anterior.
+20      add bitacora
+20      commit -m "Paso 20"
