@@ -1,11 +1,15 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Alegria Puente, Aaron                %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+02      branch DatosPersonales
+02      checkout DatosPersonales
+03      add datosPrueba.txt
+04      add bitacora.txt
 05      commit -m "Paso 05"
 06      checkout master
 07      branch Herramientas
