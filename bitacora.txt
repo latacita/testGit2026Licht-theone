@@ -13,3 +13,8 @@
 08      add herramientas.txt
 08      add bitacora.txt
 09      commit -m "Paso 09"
+15      checkout Herramientas
+16      stash pop
+16      add herramientas.txt
+16      add bitacora.txt
+16      commit -m "Paso 16"
