@@ -6,3 +6,10 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+05      commit -m "Paso 05"
+06      checkout master
+07      branch Herramientas
+07      checkout Herramientas
+08      add herramientas.txt
+08      add bitacora.txt
+09      commit -m "Paso 09"

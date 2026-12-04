@@ -1,0 +1,2 @@
+Se usa git en terminal, sourcetree como apoyo visual y visual studio code
+como editor de texto y resolutor de conflictos.
