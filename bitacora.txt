@@ -44,3 +44,10 @@
                                     recursiva por el mismo motivo que la anterior.
 20      add bitacora
 20      commit -m "Paso 20"
+21      tag FusionTerminada
+22      push origin master          Falla porque en el repositorio remoto hay cambios que yo no tengo
+                                    al no haber hecho un pull puesto que no se me ha requerido.
+22      pull                        Resuelvo el conflico con el archivo datosPrueba
+23      add bitacora
+23      commit -m "Paso 23"
+23      push origin master
